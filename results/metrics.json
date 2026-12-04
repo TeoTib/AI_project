@@ -1,0 +1,36 @@
+{
+  "dataset": "life_generations.json",
+  "automaton": "Conway Game of Life",
+  "input_shape": [
+    3,
+    3
+  ],
+  "task": "Predict next center-cell state from current 3x3 neighborhood",
+  "seed": 42,
+  "train_simulations": 128,
+  "test_simulations": 32,
+  "train_cells_available": 120000,
+  "train_cells_balanced": 45318,
+  "test_cells": 46080,
+  "test_live_fraction": 0.18741319444444443,
+  "model": "MLP 9-32-16-1",
+  "iterations": 16,
+  "accuracy": 1.0,
+  "balanced_accuracy": 1.0,
+  "f1_live": 1.0,
+  "confusion_matrix_0_1": [
+    [
+      37444,
+      0
+    ],
+    [
+      0,
+      8636
+    ]
+  ],
+  "baseline_all_dead_accuracy": 0.8125868055555555,
+  "baseline_all_dead_balanced_accuracy": 0.5,
+  "baseline_all_dead_f1": 0.0,
+  "exact_next_grid_accuracy": 1.0,
+  "evaluated_test_grids": 320
+}
