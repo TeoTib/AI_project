@@ -1,0 +1,16 @@
+{
+  "question": "How many cells of type X exist after N iterations?",
+  "automaton": "BriansBrain",
+  "dataset_records": 9000,
+  "distinct_worlds": 750,
+  "train_examples": 7200,
+  "test_examples": 1800,
+  "train_worlds": 600,
+  "test_worlds": 150,
+  "test_mae_cells": 4.6311,
+  "test_rmse_cells": 6.4199,
+  "test_exact_count_accuracy": 0.1706,
+  "baseline_mae_cells": 20.2256,
+  "baseline_exact_count_accuracy": 0.0328,
+  "note": "NN predicts the cell count; exact answers in the CelLab API use Grid.simulate, not NN approximations."
+}
